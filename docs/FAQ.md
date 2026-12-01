@@ -94,9 +94,10 @@ Disable or remove it in the root manager and reboot. Keys created through OMK
 are not converted into normal System keys, so some selected apps may ask you
 to sign in or register again after OMK is disabled.
 
-OMK's persistent data is stored outside the module folder and may remain after
-uninstallation. Do not delete it merely to make an uninstall look clean.
-Deleting it can permanently remove keys that apps still need.
+Disabling keeps OMK's files. But uninstalling **DO permanently remove** `/data/adb/omk`
+and `/data/misc/keystore/omk`, including configuration, keyboxes, logs, and all
+OMK-created keys. Back up any files you need before uninstalling. Losing these
+keys can make encrypted app data unreadable.
 
 ## Choosing apps and changing settings
 
