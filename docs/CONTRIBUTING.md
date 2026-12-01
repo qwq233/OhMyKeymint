@@ -110,8 +110,8 @@ CMake, Ninja, and bindgen tools required to build BoringSSL.
 The generator has host-only checks, separate from Android production validation:
 
 ```sh
-cargo test --manifest-path libs/aidl/Cargo.toml
-cargo clippy --manifest-path libs/aidl/Cargo.toml --all-targets -- -D warnings
+cargo test --manifest-path libs/aidl-generator/Cargo.toml
+cargo clippy --manifest-path libs/aidl-generator/Cargo.toml --all-targets -- -D warnings
 ```
 
 Generate the local Cargo configuration and build with the existing scripts:

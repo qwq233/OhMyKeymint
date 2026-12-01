@@ -40,4 +40,4 @@ zeroize = { version = "1.9.2", features = ["alloc", "zeroize_derive"] }
 hex = "0.4.3"
 
 [build-dependencies]
-aidl-generator = { version = "0.1.0", path = "../libs/aidl" }
+aidl-generator = { version = "0.1.0", path = "../libs/aidl-generator" }

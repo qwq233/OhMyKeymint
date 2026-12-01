@@ -11,7 +11,7 @@ fn main() {
 
     prost_build::Config::new()
         .out_dir(out_dir)
-        .compile_protos(&["proto/storage.proto"], &["proto/"])
+        .compile_protos(&["libs/proto/storage.proto"], &["libs/proto/"])
         .expect("Failed to compile .proto files");
 
     let mod_file = format!("{}/mod.rs", out_dir);

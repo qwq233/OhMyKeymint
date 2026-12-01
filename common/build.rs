@@ -5,7 +5,7 @@ fn main() {
     let input = PathBuf::from(
         env::var_os("CARGO_MANIFEST_DIR").expect("Cargo supplies CARGO_MANIFEST_DIR"),
     )
-    .join("../aidl");
+    .join("../libs/aidl");
     let output = PathBuf::from(env::var_os("OUT_DIR").expect("Cargo supplies OUT_DIR"));
     let mut aidl = aidl_generator::Builder::new(&input, output, "37.0.0")
         .min_sdk_version(33)
