@@ -2,7 +2,7 @@ name: Issue policy
 
 on:
   issues:
-    types: [opened, reopened]
+    types: [opened]
   push:
     branches: [master]
     paths:
@@ -51,6 +51,12 @@ jobs:
             const params = { ...context.repo, issue_number: context.payload.issue.number };
             const { data: issue } = await github.rest.issues.get(params);
             if (issue.state !== 'open') return;
+
+            const { data: permission } = await github.rest.repos.getCollaboratorPermissionLevel({
+              ...context.repo,
+              username: issue.user.login,
+            });
+            if (['admin', 'write'].includes(permission.permission)) return;
 
             const errors = validateIssue(issue);
             if (errors.length === 0) return;
