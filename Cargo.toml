@@ -18,7 +18,7 @@ libc = "0.2.190"
 prost = "0.14.4"
 hex = "0.4.3"
 log = "0.4.34"
-rusqlite = { version = "0.43.0", features = ["bundled"] }
+rusqlite = { version = "0.44.0", features = ["bundled"] }
 anyhow = "1.0.104"
 lazy_static = "1.5.1"
 thiserror = "2.0.21"
