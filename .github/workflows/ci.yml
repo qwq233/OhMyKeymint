@@ -62,6 +62,7 @@ jobs:
       run: |
         cd boringssl
         export PATH="~/.cargo/bin:$PATH"
+        export BINDGEN_EXTRA_CLANG_ARGS="--sysroot=$ANDROID_SDK_ROOT/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot --target=aarch64-linux-android33"
         $ANDROID_SDK_ROOT/cmake/4.1.2/bin/cmake -GNinja -B build \
           -DRUST_BINDINGS=aarch64-linux-android \
           -DCMAKE_SYSROOT=$ANDROID_SDK_ROOT/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/ \
