@@ -33,7 +33,7 @@ der = "0.8.3"
 toml = "1.2.2"
 regex = "1.13.2"
 base64 = "0.23.1"
-quick-xml = { version = "0.42.0", features = ["serialize"] }
+quick-xml = { version = "0.43.0", features = ["serialize"] }
 num_cpus = "1.17.0"
 binder = { version = "0.1.1", path = "libs/binder", package = "android-binder" }
 zerocopy = { version = "0.8.64", features = ["derive"] }
